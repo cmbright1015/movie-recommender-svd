@@ -22,7 +22,7 @@ build any model.
 ## Results
 1. **Low rank beats averages, but only with the baseline subtracted.**
    Filling the gaps with movie averages and taking an SVD never beat
-   the baseline (best validation RMSE 0.993 vs. 0.973), but the SVD of
+   the baseline, but the SVD of
    the baseline deviations did, reaching a test RMSE of 0.925 at k = 15
    compared with 0.955 for the baseline.
    ![Test error against k](figures/rmse_vs_k.png)
@@ -66,8 +66,8 @@ Our functions are in `src/evaluate.py` and `src/models.py`.
   by another of lower rank, Psychometrika 1, 211-218.
 
 ## Use of AI tools
-I used Claude Code (Anthropic) to help write and debug the notebook
-code and the functions in `src/`, to draft and edit the explanation
+I used Claude Code to help write and debug the notebook
+code and the functions in `src/`, to edit the explanation
 text in the notebooks, and to draft this README. I checked the outputs
 and the numbers quoted here against the notebooks.
 
