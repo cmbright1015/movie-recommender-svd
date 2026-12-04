@@ -2,7 +2,7 @@
 
 ![Test error of every model we built](figures/hero.png)
 
-**Our best model predicts hidden ratings to within 0.925 stars (RMSE), 3% better than the best simple average (0.955), and without being told any genres it discovered a "sci-fi vs. musicals" taste factor.**
+**Our model guesses a person's movie ratings to within about 0.93 stars, slightly (3%) better than using averages, and it discovered a "sci-fi vs. musicals" taste split without ever being told genres.**
 
 ## The question
 Can you predict what someone will like from what everyone else
